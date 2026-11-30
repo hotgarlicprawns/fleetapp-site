@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Fleet</title>
+    <link>https://fleetapp.in</link>
+    <item>
+      <title>Fleet 1.0.3</title>
+      <pubDate>Mon, 30 Nov 2026 14:10:07 GMT</pubDate>
+      <sparkle:version>1.0.3</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>Helper cost: each Claude pane shows what its helpers (subagents) cost so far and how many are running. Hover for each helper's size and cost. Cost alerts: Fleet warns once when a running helper passes 200K tokens, and once when a big chat's 1-hour cache has 10 minutes left. Fleet only warns; it never stops a helper. Turn the alerts off in Settings &gt; Cost alerts.</description>
+      <enclosure url="https://github.com/hotgarlicprawns/fleetapp-site/releases/download/v1.0.3/Fleet-1.0.3.zip" length="5142402" type="application/octet-stream" sparkle:edSignature="6BiSIpY6DZwXPK4KULWT9dfLgqX1WjtttYiAfE/V0IC3PzISbEEEvELT1taTk3NK3vuO3um9ufkO+9cAAY7JCw=="/>
+    </item>
+  </channel>
+</rss>
